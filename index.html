@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DataPilot AI</title>
+<style>body{font-family:system-ui,Arial;margin:0;background:#f1f5f9}header{background:linear-gradient(135deg,#0e7490,#312e81);color:#fff;padding:28px}main{max-width:1000px;margin:auto;padding:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px #0001}.big{font-size:25px;font-weight:800;color:#0e7490}input{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:9px}button{margin-top:10px;background:#0e7490;color:#fff;border:0;padding:12px 18px;border-radius:9px;font-weight:700}#ans{font-size:19px;font-weight:700;margin-top:14px}</style></head>
+<body><header><h1>DataPilot AI</h1><p>Intelligent Analytics & Reporting Assistant · Synthetic data · By Yashim Ibrahim</p></header><main>
+<section class="grid"><div class="card"><div class="big">3,000</div>Orders</div>
+<div class="card"><div class="big">₦1.66B</div>Revenue</div>
+<div class="card"><div class="big">30.27%</div>Margin</div>
+<div class="card"><div class="big">4.0%</div>Returns</div></section>
+<section class="card" style="margin-top:16px"><h2>Ask the Data</h2>
+<p>Try: top region · best category · profit margin · returns · recommendation</p>
+<input id="q" value="What is the top region?"><button onclick="ask()">Ask DataPilot</button><div id="ans"></div></section>
+<section class="card" style="margin-top:16px"><h2>Auto Executive Report</h2><ul id="ins"></ul></section>
+<p><a href="https://github.com/SPYNEXT/datapilot-ai">GitHub code & data</a></p></main>
+<script>const INS=["Total revenue is \u20a61,661,120,328 with \u20a6502,842,177 profit (30.3% margin).", "North is the top region by revenue.", "Home is the top category by revenue.", "Return rate is 4.0%.", "Recommendation: protect top-category stock, investigate returns, and replicate top-region playbook."],REG={"South": {"orders": 721, "revenue_ngn": 397202474, "profit_ngn": 119486931}, "West": {"orders": 724, "revenue_ngn": 408724819, "profit_ngn": 125621203}, "North": {"orders": 755, "revenue_ngn": 428004624, "profit_ngn": 127598231}, "East": {"orders": 800, "revenue_ngn": 427188411, "profit_ngn": 130135812}},CAT={"Electronics": {"orders": 614, "revenue_ngn": 334100387, "profit_ngn": 101131105}, "Beauty": {"orders": 572, "revenue_ngn": 321744591, "profit_ngn": 98316527}, "Groceries": {"orders": 616, "revenue_ngn": 345378145, "profit_ngn": 105278044}, "Home": {"orders": 632, "revenue_ngn": 351553246, "profit_ngn": 104154685}, "Fashion": {"orders": 566, "revenue_ngn": 308343959, "profit_ngn": 93961816}};
+ins.innerHTML=INS.map(x=>`<li>${x}</li>`).join('');
+function top(o){return Object.entries(o).sort((a,b)=>b[1].revenue_ngn-a[1].revenue_ngn)[0][0]}
+function ask(){const t=q.value.toLowerCase();let a=INS[0];
+if(t.includes('region'))a=top(REG)+' is the top region by revenue.';
+else if(t.includes('categor')||t.includes('product'))a=top(CAT)+' is the top category by revenue.';
+else if(t.includes('margin')||t.includes('profit'))a='Profit ₦502,842,177, margin 30.27%.';
+else if(t.includes('return'))a='Return rate is 4.0%.';
+else if(t.includes('recommend'))a=INS[INS.length-1];
+ans.textContent='🤖 '+a;}</script></body></html>
