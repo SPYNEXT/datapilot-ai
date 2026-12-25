@@ -1,0 +1,127 @@
+{
+  "project": "DataPilot AI \u2013 Intelligent Analytics & Reporting Assistant",
+  "synthetic": true,
+  "orders": 3000,
+  "revenue_ngn": 1661120328,
+  "profit_ngn": 502842177,
+  "margin_pct": 30.27,
+  "return_rate_pct": 4.0,
+  "monthly": {
+    "2026-01": {
+      "orders": 247,
+      "revenue_ngn": 126366915,
+      "profit_ngn": 38098923
+    },
+    "2026-09": {
+      "orders": 252,
+      "revenue_ngn": 153776032,
+      "profit_ngn": 45589205
+    },
+    "2026-07": {
+      "orders": 256,
+      "revenue_ngn": 141678006,
+      "profit_ngn": 44155202
+    },
+    "2026-04": {
+      "orders": 266,
+      "revenue_ngn": 136298022,
+      "profit_ngn": 40815798
+    },
+    "2026-08": {
+      "orders": 268,
+      "revenue_ngn": 146583233,
+      "profit_ngn": 45706837
+    },
+    "2026-11": {
+      "orders": 246,
+      "revenue_ngn": 149535676,
+      "profit_ngn": 45228755
+    },
+    "2026-10": {
+      "orders": 259,
+      "revenue_ngn": 157161955,
+      "profit_ngn": 45529318
+    },
+    "2026-12": {
+      "orders": 237,
+      "revenue_ngn": 145144655,
+      "profit_ngn": 43381838
+    },
+    "2026-05": {
+      "orders": 255,
+      "revenue_ngn": 135431647,
+      "profit_ngn": 42516156
+    },
+    "2026-06": {
+      "orders": 226,
+      "revenue_ngn": 118335210,
+      "profit_ngn": 35409316
+    },
+    "2026-03": {
+      "orders": 248,
+      "revenue_ngn": 133593291,
+      "profit_ngn": 40324690
+    },
+    "2026-02": {
+      "orders": 240,
+      "revenue_ngn": 117215686,
+      "profit_ngn": 36086139
+    }
+  },
+  "by_region": {
+    "South": {
+      "orders": 721,
+      "revenue_ngn": 397202474,
+      "profit_ngn": 119486931
+    },
+    "West": {
+      "orders": 724,
+      "revenue_ngn": 408724819,
+      "profit_ngn": 125621203
+    },
+    "North": {
+      "orders": 755,
+      "revenue_ngn": 428004624,
+      "profit_ngn": 127598231
+    },
+    "East": {
+      "orders": 800,
+      "revenue_ngn": 427188411,
+      "profit_ngn": 130135812
+    }
+  },
+  "by_category": {
+    "Electronics": {
+      "orders": 614,
+      "revenue_ngn": 334100387,
+      "profit_ngn": 101131105
+    },
+    "Beauty": {
+      "orders": 572,
+      "revenue_ngn": 321744591,
+      "profit_ngn": 98316527
+    },
+    "Groceries": {
+      "orders": 616,
+      "revenue_ngn": 345378145,
+      "profit_ngn": 105278044
+    },
+    "Home": {
+      "orders": 632,
+      "revenue_ngn": 351553246,
+      "profit_ngn": 104154685
+    },
+    "Fashion": {
+      "orders": 566,
+      "revenue_ngn": 308343959,
+      "profit_ngn": 93961816
+    }
+  },
+  "auto_insights": [
+    "Total revenue is \u20a61,661,120,328 with \u20a6502,842,177 profit (30.3% margin).",
+    "North is the top region by revenue.",
+    "Home is the top category by revenue.",
+    "Return rate is 4.0%.",
+    "Recommendation: protect top-category stock, investigate returns, and replicate top-region playbook."
+  ]
+}
